@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleExecutable</key>
+	<string>AndroidPhoneAudio</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.android2pc.androidphoneaudio.driver</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>AndroidPhoneAudio</string>
+	<key>CFBundlePackageType</key>
+	<string>BNDL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.1.0</string>
+	<key>CFBundleSignature</key>
+	<string>????</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>12.0</string>
+	<key>NSHumanReadableCopyright</key>
+	<string>MIT licensed. Part of the Android2PC bridge.</string>
+
+	<!-- The CFPlugIn factory that the HAL (coreaudiod) looks for.
+	     The type UUID below is kAudioServerPlugInTypeUUID and must not change. -->
+	<key>CFPlugInFactories</key>
+	<dict>
+		<key>8A5C1B2E-4D3F-4A6B-9C7D-1E2F3A4B5C6D</key>
+		<string>AndroidPhoneAudio_Create</string>
+	</dict>
+	<key>CFPlugInTypes</key>
+	<dict>
+		<key>443ABAB8-E7B3-491A-B985-BEB9187030DB</key>
+		<array>
+			<string>8A5C1B2E-4D3F-4A6B-9C7D-1E2F3A4B5C6D</string>
+		</array>
+	</dict>
+
+	<!-- Optional.  Only add this if you later talk to a Mach service.
+	<key>AudioServerPlugIn_MachServices</key>
+	<array>
+		<string>com.android2pc.audiobridge.helper</string>
+	</array>
+	-->
+
+	<!-- Optional.  Restricts loading to machines that expose these IOKit
+	     services.  Omitted: this driver is useful on every Mac. -->
+	<!--
+	<key>AudioServerPlugIn_LoadingConditions</key>
+	<dict>
+		<key>IOService Matching</key>
+		<array>
+			<dict>
+				<key>IOProviderClass</key>
+				<string>IOPlatformExpertDevice</string>
+			</dict>
+		</array>
+	</dict>
+	-->
+</dict>
+</plist>

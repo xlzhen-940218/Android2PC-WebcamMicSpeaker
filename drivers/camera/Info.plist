@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleExecutable</key>
+	<string>AndroidPhoneCamera</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.lwmmic.androidphonecamera</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>AndroidPhoneCamera</string>
+	<key>CFBundlePackageType</key>
+	<string>BNDL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>NSHumanReadableCopyright</key>
+	<string>MIT. Derived from elisescu/coremediaio-dal-minimal-example.</string>
+	<key>CFPlugInFactories</key>
+	<dict>
+		<key>6F4B7C1E-2A3D-4E5F-9A0B-1C2D3E4F5A6B</key>
+		<string>PlugInMain</string>
+	</dict>
+	<key>CFPlugInTypes</key>
+	<dict>
+		<key>30010C1C-93BF-11D8-8B5B-000A95AF9C6A</key>
+		<array>
+			<string>6F4B7C1E-2A3D-4E5F-9A0B-1C2D3E4F5A6B</string>
+		</array>
+	</dict>
+</dict>
+</plist>

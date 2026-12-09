@@ -1,0 +1,10 @@
+# cmio_probe with CMIO_DAL_Extra_PlugIn_Directory=/Users/xionglongzhen/Documents/GitHub/Android2PC-WebcamMicSpeaker/drivers/camera/build
+device count: 0
+
+# system-override state:
+legacy-camera-plugins-without-sw-camera-indication = off
+
+# CoreMediaIO gate log:
+2026-12-09 10:54:00.993 Df com.apple.cmio.registerassistantservice[407:69a21] [com.apple.cmio:] RegisterAssistantService.m:1736:-[RegisterAssistantServer addRegisterAssistantConnection:]_block_invoke allow-3p-plugins: 0
+2026-12-09 10:54:00.993 Df cmio_probe[13005:6b0f6] [com.apple.cmio:] CMIOEnvironment.cpp:87:CMIOEnvironmentAllowsThirdPartyDALPlugins_block_invoke will load 3rd party plug-ins: F
+2026-12-09 10:54:00.995 Df cmio_probe[13005:6b0f6] [com.apple.cmio:] CMIO_DAL_PlugInManagement.cpp:807:LoadPlugInNow Load plugin now (false) <private>
